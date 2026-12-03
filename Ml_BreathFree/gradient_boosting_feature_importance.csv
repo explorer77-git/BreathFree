@@ -1,0 +1,21 @@
+Feature,Importance
+numerical__cigarettes_per_day,0.20051887941620702
+numerical__bmi,0.16709796451546968
+numerical__pef_ml_s,0.11517043930194863
+numerical__fev1_ml,0.11058111179218763
+numerical__age,0.08260173873565195
+numerical__FEV1_FVC,0.06608242621866173
+numerical__weight_kg,0.057936848107870066
+numerical__height_cm,0.04422303654016972
+numerical__total_cholesterol_mg_dl,0.04127059441409305
+numerical__sex,0.03687431585111035
+numerical__smoking_Not current,0.034309214372619086
+numerical__fvc_ml,0.016108607419935903
+numerical__systolic_bp,0.013056979905325018
+numerical__diastolic_bp,0.009306050157165447
+numerical__smoking_Unknown,0.0016808778528885765
+numerical__pulse_bpm,0.0016675471161537653
+numerical__smoking_Current - every day,0.0011760495996474998
+numerical__smoking_duration_years,0.00033731868289481066
+numerical__smoking_start_age,0.0
+numerical__smoking_Current - some days,0.0

@@ -1,0 +1,38 @@
+# Python environments
+.venv/
+**/.venv/
+venv/
+**/venv/
+.mlenv/
+**/.mlenv/
+
+# Node dependencies
+node_modules/
+**/node_modules/
+
+# Build files
+dist/
+**/dist/
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# Environment variables and secrets
+.env
+**/.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs and system files
+*.log
+.DS_Store
+Thumbs.db
+
+# Additional ML environment
+.mlvenv/
+**/.mlvenv/
